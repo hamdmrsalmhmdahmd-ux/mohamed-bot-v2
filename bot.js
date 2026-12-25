@@ -1,7 +1,7 @@
 const token = process.env.TELEGRAM_BOT_TOKEN;8915021231:AAFz8RNDdJ63QC0PHVboF7QRPYMtGUll9OI
 
 if (!token) {
-  console.error("TELEGRAM_BOT_TOKEN is not set. Copy .env.example to .env and add your token.");
+  console.error("TELEGRAM_BOT_TOKEN is not set. Copy .env.example to .env 8915021231:AAFz8RNDdJ63QC0PHVboF7QRPYMtGUll9OI.env.example.");
   process.exit(1);
 }
 
