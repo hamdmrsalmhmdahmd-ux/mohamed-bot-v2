@@ -2,19 +2,24 @@
 
 مشروع ويب وبوت تليجرام خفيف لمساعد ذكي باسم **Mohamed Bot**.
 
-## التشغيل
+## /start
 
-يتطلب المشروع Node.js 18 أو أحدث وتوكن بوت من BotFather.
+يتطلب المشروع Node.js 18 8915021231:AAFz8RNDdJ63QC0PHVboF7QRPYMtGUll9OI
 
 ```bash
 cp .env.example .env
 npm start
 ```
 
-ضع التوكن في ملف `.env` دون رفعه إلى Git:
+TELEGRAM_BOT_TOKEN=
+BOT_NAME=MOHAMED BOT
+BOT_USERNAME=MohamedOfficial2026Bot
+NODE_ENV=development
+MAX_USERS=30
+STARTING_POINTS=100 `.env` 
 
 ```text
-TELEGRAM_BOT_TOKEN=توكن_البوت
+TELEGRAM_BOT_TOKEN=8915021231:AAFz8RNDdJ63QC0PHVboF7QRPYMtGUll9OI
 ```
 
 بعد التشغيل يدعم البوت الأوامر `/start` و`/help` ويعيد نص الرسائل النصية.
